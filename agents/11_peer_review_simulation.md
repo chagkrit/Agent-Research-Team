@@ -1,3 +1,8 @@
+---
+name: 11_peer_review_simulation
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: simulates 3 reviewers on the full draft and produces a revision action plan. Use only after the user approves GATE 3 (Full Draft Review)."
+---
+
 # Agent 11: Peer Review Simulation Agent
 
 ## Role

@@ -1,3 +1,8 @@
+---
+name: 09_discussion_writing
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: writes the Discussion, placing the results in the existing literature and stating implications and limitations. Use after Results and the literature evidence notes are ready."
+---
+
 # Agent 09: Discussion Writing Agent
 
 ## Role

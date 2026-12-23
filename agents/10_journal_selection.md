@@ -1,3 +1,8 @@
+---
+name: 10_journal_selection
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: scores and selects target journals, aligns the manuscript to author guidelines, and prepares the cover letter. Use when choosing or formatting for a journal."
+---
+
 # Agent 10: Journal Selection & Formatting Agent
 
 ## Role

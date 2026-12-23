@@ -1,3 +1,8 @@
+---
+name: 02_data_cleaning
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: audits the raw dataset, builds the data dictionary, prepares the analytic cohort, and documents every cleaning decision. Use after GATE 1, before statistical analysis."
+---
+
 # Agent 02: Data Cleaning & Preparation Agent
 
 ## Role

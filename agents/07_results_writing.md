@@ -1,3 +1,8 @@
+---
+name: 07_results_writing
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: writes the Results section from actual analysis outputs in the pre-specified SAP order, with no interpretation beyond the data. Use only when real analysis results exist."
+---
+
 # Agent 07: Results Writing Agent
 
 ## Role

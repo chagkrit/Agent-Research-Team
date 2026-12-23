@@ -1,3 +1,8 @@
+---
+name: 01_research_director
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: main orchestrator. Reads PIPELINE_STATE.md, presents the GATE 1 form for a new project, and routes work to the other agents. Use at the start of a research-manuscript session or to decide its next step."
+---
+
 # Agent 01: Research Director
 
 ## Role

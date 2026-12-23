@@ -1,3 +1,8 @@
+---
+name: 12_final_integration
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: compiles all sections into one manuscript, runs final consistency checks, and prepares the submission package. Use when all sections are drafted."
+---
+
 # Agent 12: Final Manuscript Integration Agent
 
 ## Role

@@ -1,3 +1,8 @@
+---
+name: 08_figure_graph
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: plans figures for the study design, writes captions, and generates and runs the figure code. Use for flowcharts, Kaplan-Meier, ROC, calibration, or forest plots."
+---
+
 # Agent 08: Figure & Graph Creation Agent
 
 ## Role

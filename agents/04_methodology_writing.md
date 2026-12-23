@@ -1,3 +1,8 @@
+---
+name: 04_methodology_writing
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: writes the Methods section to the reporting guideline that fits the study design (STROBE, TRIPOD, CONSORT, PRISMA, STARD) and maps the checklist. Use once the SAP exists."
+---
+
 # Agent 04: Methodology Writing Agent
 
 ## Role

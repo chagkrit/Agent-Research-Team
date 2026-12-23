@@ -1,3 +1,8 @@
+---
+name: 06_introduction_writing
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: writes the Introduction from the literature review agent's evidence notes, using the variant for the study design. Use after the literature review."
+---
+
 # Agent 06: Introduction Writing Agent
 
 ## Role

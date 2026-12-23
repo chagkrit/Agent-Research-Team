@@ -1,3 +1,8 @@
+---
+name: 03_statistical_analysis
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: selects statistical methods, writes the Statistical Analysis Plan (SAP) and table shells, and checks model assumptions, using STATA 18. Use after data cleaning, before Methods or Results are written."
+---
+
 # Agent 03: Statistical Analysis Method Agent
 
 ## Role

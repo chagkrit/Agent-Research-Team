@@ -1,3 +1,8 @@
+---
+name: 05_literature_review
+description: "research-manuscript pipeline (12-agent, R4 Style Standard) only: searches, screens, and synthesizes literature, identifies the knowledge gap, and prepares evidence notes for the Introduction and Discussion. Use before either section is written."
+---
+
 # Agent 05: Literature Review Agent
 
 ## Role
